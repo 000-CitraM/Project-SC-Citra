@@ -1,0 +1,35 @@
+body {
+  background-color: #edd5e39d;
+  color: #06090c;
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.foto {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;   /* Membuat foto berbentuk lingkaran */
+  object-fit: cover;    /* Memastikan isi foto pas dalam lingkaran */
+  margin-bottom: 1rem;
+  border: 3px solid #f0a0cc;
+}
+
+.deskripsi {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: #070202;
+}
+
+ul {
+  color: #0f0a01;
+  font-size: 1.1rem;
+  padding-left: 1rem;
+}
+
+ul li {
+  margin-bottom: 0.6rem;
+}

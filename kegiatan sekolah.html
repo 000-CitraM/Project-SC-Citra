@@ -1,0 +1,69 @@
+<h2>Jenis Kegiatan Ekstrakulikuler</h2>
+<ul>
+            <li>Pramuka</li>
+            <li>Badminton</li>
+            <li>Basket</li>
+        </ul>
+
+<h2>Langkah-langkah Pendaftaran Ekstrakulikuler</h2> 
+
+<ol>
+            <li>Buka Web</li>
+            <li>Login Akun</li>
+            <li>Pilih Ekstrakulikuler</li>
+            <li>Isi Formulir</li>
+            <li>Selesai</li>
+        </ol>
+
+<table border="1">
+            <tr>
+                <th>Nama Kegiatan</th>
+                <th>Hari</th>
+                <th>Waktu</th>
+            </tr>
+            <tr>
+                <td>Pramuka</td>
+                <td>Kamis</td>
+                <td>14.00-17.30</td>
+            </tr>
+            <tr>
+                <td>Badminton</td>
+                <td>Jumat</td>
+                <td>15.00-17.00</td>
+            </tr>
+            <tr>
+                <td>Basket</td>
+                <td>Selasa</td>
+                <td>14.00-17.00</td>
+            </tr>
+        </table>
+
+<h2>Form Pendaftaran</h2>
+        <form action="">
+            <label for="nama">Nama Siswa :</label><br>
+            <input type="text" name="nama lengkap"><br>
+            <label for="kelas">Kelas :</label><br>
+            <input type="text" name="NIS">
+        </form>
+
+        <form action="proses.php" method="post">
+            Nama: <input type="text" name="nama lengkap"><br>
+            NIS: <input type="NIS" name="NIS"><br>
+            Hari: 
+            <input type="radio" name="jk" value="K"> Kamis
+            <input type="radio" name="jk" value="J"> Jumat
+            <input type="radio" name="jk" value="S"> Selasa<br>
+            Waktu
+            <input type="checkbox" name="Waktu" value="14.00-17.30"> 14.00-17.30
+            <input type="checkbox" name="Waktu" value="15.00-17.00"> 15.00-17.00
+            <input type="checkbox" name="Waktu" value="14.00-17.00"> 14.00-17.00<br>
+            Kegiatan Ekstrakulikuler
+            <select name="Kegiatan Ekstrakulikuleer">
+                <option value="Pramuka">Pramuka</option>
+                <option value="Badminton">Badminton</option>
+                <option value="Basket">Basket</option>
+            </select><br>
+            Pesan: <br>
+            <textarea name="pesan"></textarea><br>
+            <button type="submit">Kirim</button>
+        </form>
